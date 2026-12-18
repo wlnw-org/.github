@@ -1,0 +1,26 @@
+name: Bug report
+description: Something does not work as described.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it?
+      description: Steps, a link, or a small file that shows the problem. Do not attach anything private.
+  - type: input
+    id: version
+    attributes:
+      label: Version and system
+      description: For example "Studio 0.1.26 on Windows 11" or "wlnw.org in Firefox".
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error messages or logs
+      render: text
