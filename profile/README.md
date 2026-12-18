@@ -41,6 +41,10 @@ Weekly species records, effort and arrival dates from openly licensed sources ar
 - **Have recordings or camera-trap photos?** Process and publish them with [Studio](https://wlnw.org/studio).
 - **Research or institution?** Start at [wlnw.org/research](https://wlnw.org/research) and [wlnw.org/institutions](https://wlnw.org/institutions).
 - **Found a problem or have an idea?** Open an issue in the project's repository, or use the [feedback form](https://wlnw.org/feedback).
+- **Want to help build it?** Read [how to contribute](https://github.com/wlnw-org/.github/blob/main/CONTRIBUTING.md) and look for issues labelled [good first issue](https://github.com/search?q=org%3Awlnw-org+label%3A%22good+first+issue%22+state%3Aopen&type=issues).
+- **Want to support it?** Sponsor the work on [Open Collective](https://opencollective.com/wildlife-network) or [GitHub Sponsors](https://github.com/sponsors/arunrajiah). Every Open Collective expense is public.
+
+How the projects are run: [Governance](https://github.com/wlnw-org/.github/blob/main/GOVERNANCE.md) · [Code of Conduct](https://github.com/wlnw-org/.github/blob/main/CODE_OF_CONDUCT.md) · [Security](https://github.com/wlnw-org/.github/blob/main/SECURITY.md) · [Getting help](https://github.com/wlnw-org/.github/blob/main/SUPPORT.md)
 
 ### Thanks
 

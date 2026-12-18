@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Help and guides
+    url: https://wlnw.org/help
+    about: How to use the map, Studio, the agent and the apps.
+  - name: Something looks wrong on the map
+    url: https://wlnw.org/feedback
+    about: Tell us about a wrong record, species or place.
+  - name: Security problem or sensitive location
+    url: https://github.com/wlnw-org/.github/blob/main/SECURITY.md
+    about: Please report these privately, not in an issue.
